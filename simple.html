@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bunny — Professional UI for your product</title>
+    <meta name="description" content="Bunny — simple, fast, and delightful product UX for teams and startups." />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <img src="logo.svg" alt="Bunny logo">
+        </div>
+
+        <nav class="nav" aria-label="primary">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+          <a href="#" class="btn">Get started</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero card" aria-labelledby="heroTitle">
+          <div>
+            <h1 id="heroTitle">Bunny — fast product UX and delightful experiences</h1>
+            <p class="lead">Design-first components and thoughtful workflows for startups, teams, and professional creators.</p>
+
+            <div class="cta-row">
+              <button class="btn">Get started — free</button>
+              <a href="#pricing" class="btn" style="background:transparent;border:1px solid rgba(255,255,255,0.06);">See pricing</a>
+            </div>
+
+            <div class="kpis">
+              <div class="kpi"><strong>99.9%</strong><span class="muted">Uptime</span></div>
+              <div class="kpi"><strong>150+</strong><span class="muted">Integrations</span></div>
+              <div class="kpi"><strong>10k+</strong><span class="muted">Users worldwide</span></div>
+            </div>
+          </div>
+
+          <aside class="card" aria-hidden="false">
+            <strong style="display:block;margin-bottom:8px">Quick onboarding</strong>
+            <p class="help muted">Connect your tools and create a workspace in under 90 seconds — our onboarding guides get you set up immediately.</p>
+            <dl style="margin-top:12px;color:var(--muted);font-size:14px">
+              <dt><strong>Workspace</strong></dt>
+              <dd>Create teams & projects</dd>
+              <dt><strong>Security</strong></dt>
+              <dd>Enterprise-ready SSO & audit logs</dd>
+            </dl>
+          </aside>
+        </section>
+
+        <section id="features" class="features">
+          <div class="feature card">
+            <h3>Design system</h3>
+            <p>Flexible components and tokens make it a breeze to maintain consistent UI across apps.</p>
+          </div>
+          <div class="feature card">
+            <h3>Developer-first</h3>
+            <p>Lightweight, testable, and ready to integrate into your frontend stack or app.</p>
+          </div>
+          <div class="feature card">
+            <h3>Scalable security</h3>
+            <p>Granular permissions, audit trails, and SOC‑2 friendly patterns for secure growth.</p>
+          </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+          <div class="plan card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <h4>Hobby</h4>
+                <div class="price">Free</div>
+              </div>
+              <div class="muted">Try for small projects</div>
+            </div>
+            <ul>
+              <li>Basic components</li>
+              <li>Community support</li>
+            </ul>
+            <div style="margin-top:12px"><button class="btn">Start free</button></div>
+          </div>
+
+          <div class="plan card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <h4>Pro</h4>
+                <div class="price">$29 / month</div>
+              </div>
+              <div class="muted">Popular</div>
+            </div>
+            <ul>
+              <li>Full component library</li>
+              <li>Team workspaces & SSO</li>
+              <li>Priority support</li>
+            </ul>
+            <div style="margin-top:12px"><button class="btn">Try Pro</button></div>
+          </div>
+
+          <div class="plan card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <h4>Enterprise</h4>
+                <div class="price">Custom</div>
+              </div>
+              <div class="muted">For large teams</div>
+            </div>
+            <ul>
+              <li>Custom SLAs</li>
+              <li>On-prem & SSO</li>
+              <li>Dedicated support</li>
+            </ul>
+            <div style="margin-top:12px"><button class="btn">Contact sales</button></div>
+          </div>
+        </section>
+
+        <section class="testimonial card" aria-label="testimonial">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=60&auto=format&fit=crop&s=placeholder" alt="CEO avatar">
+          <div>
+            <div style="font-weight:700">"Using Bunny cut our UI delivery time in half — the team adopted it instantly."</div>
+            <div class="meta">— Jordan Hayes, CEO at Bright Labs</div>
+          </div>
+        </section>
+
+        <section id="contact" class="contact">
+          <div class="card">
+            <h3>Get in touch</h3>
+            <p class="help muted">Have questions? Need a custom plan? Fill the form and we'll reply within one business day.</p>
+            <form id="contactForm" action="/api/contact" method="post">
+              <input name="name" placeholder="Your name" required />
+              <input name="email" type="email" placeholder="you@company.com" required />
+              <textarea name="message" rows="4" placeholder="Tell us briefly how we can help" required></textarea>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px">
+                <div id="contactStatus" class="muted" aria-live="polite"></div>
+                <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="submit">Send message</button></div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <h4>Office</h4>
+            <div class="muted">Seattle, WA</div>
+            <div style="margin-top:12px">
+              <strong>Sales</strong>
+              <div class="muted">sales@bunny.example</div>
+            </div>
+            <div style="margin-top:12px">
+              <strong>Support</strong>
+              <div class="muted">support@bunny.example</div>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer>
+        <div>© 2025 Bunny — Designed with care. <span class="muted">Terms & Privacy</span></div>
+      </footer>
+    </div>
+
+    <script>
+      // small helper for smooth link scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+              // Contact form: post to the backend API (progress-friendly)
+              const contactForm = document.getElementById('contactForm');
+              if(contactForm){
+                contactForm.addEventListener('submit', async (e) => {
+                  e.preventDefault();
+                  const status = document.getElementById('contactStatus');
+                  status.textContent = 'Sending...';
+                  const fd = new FormData(contactForm);
+                  try{
+                    const resp = await fetch(contactForm.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: JSON.stringify(Object.fromEntries(fd)) });
+                    const json = await resp.json();
+                    if(resp.ok && json.success){
+                      status.textContent = json.message || 'Thanks! We will respond soon.';
+                      contactForm.reset();
+                    } else {
+                      status.textContent = json.error || 'Failed to send — please try again later.';
+                    }
+                  } catch(err){
+                    status.textContent = 'Network error — could not reach server.';
+                  }
+                });
+              }
+        a.addEventListener('click', e => {
+          const href = a.getAttribute('href');
+          if(href === '#') return;
+          const el = document.querySelector(href);
+          if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        });
+      });
+    </script>
+  </body>
+</html>
+
